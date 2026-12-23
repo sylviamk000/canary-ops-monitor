@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Puerto de Mogán",
+    "island": "Gran Canaria",
+    "type": "port",
+    "latitude": 27.819,
+    "longitude": -15.763,
+    "overnight_allowed": null,
+    "description": "Bahía y zona portuaria"
+  },
+  {
+    "id": 2,
+    "name": "Playa de la Vega",
+    "island": "Gran Canaria",
+    "type": "beach",
+    "latitude": 27.777,
+    "longitude": -15.683,
+    "overnight_allowed": null,
+    "description": "Pequeña cala"
+  },
+  {
+    "id": 3,
+    "name": "Playa de Tufia",
+    "island": "Gran Canaria",
+    "type": "beach",
+    "latitude": 27.958,
+    "longitude": -15.368,
+    "overnight_allowed": null,
+    "description": "Pequeño núcleo costero"
+  },
+  {
+    "id": 4,
+    "name": "Playa del Cabrón",
+    "island": "Gran Canaria",
+    "type": "beach",
+    "latitude": 27.872,
+    "longitude": -15.391,
+    "overnight_allowed": null,
+    "description": "Zona natural costera"
+  },
+  {
+    "id": 5,
+    "name": "Playa de Santa Águeda",
+    "island": "Gran Canaria",
+    "type": "beach",
+    "latitude": 27.778,
+    "longitude": -15.705,
+    "overnight_allowed": null,
+    "description": "Pequeña bahía junto a un núcleo marinero"
+  }
+]
